@@ -11,8 +11,8 @@ We're processing samples with [e57.gs](https://e57.gs/) and publish Gaussian Spl
 
 ### Latest updates
 
-`22 Dec 2026` &nbsp; [**#2**](https://github.com/AlexanderSoroka/awesome-e57/pull/2) &nbsp; Added Fraunhofer and the Red Tower of Death in Czechia.<br>
-`22 Dec 2026` &nbsp; [**#1**](https://github.com/AlexanderSoroka/awesome-e57/pull/1) &nbsp; Added Design Hub, the FIORD campus road and the NORA piping mock-up.
+`22 Dec 2026` &nbsp; Launched the catalog with 111 E57 scans for commercial use, each with a preview, attribution and license.<br>
+`27 Dec 2026` &nbsp; Added 45 entries across five formats and published the first three Gaussian splats on [View.gs](https://view.gs/).
 
 [All updates →](UPDATES.md)
 
