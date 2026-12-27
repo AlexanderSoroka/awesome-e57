@@ -13,7 +13,7 @@ We're processing samples with [e57.gs](https://e57.gs/) and publish Gaussian Spl
 
 `27 Dec 2026` &nbsp; Added 45 entries across five formats, including 15 public housing flats and 17 stilt houses in Hong Kong.
 Other scans cover the Reiche Zeche silver mine, the Rambla Honda limestone quarry, Jarßum Harbor, the steam yacht *Carola* and the wreck of the *City of Genoa* in Lake Huron.
-Our first three interactive Gaussian splats on [View.gs](https://view.gs/) show The Strathcona’s west façade, the *Aviator* statue and the KADK reception area.<br>
+First interactive Gaussian splats on [View.gs](https://view.gs/) added for selected samples.<br>
 `22 Dec 2026` &nbsp; Launched the catalog with 111 E57 scans for commercial use, each with a preview, attribution and license.
 
 [All updates →](UPDATES.md)
