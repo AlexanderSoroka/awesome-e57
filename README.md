@@ -216,6 +216,8 @@ This is a catalog of known E57 files and sample scans whose licenses permit thei
 | <img src="previews/slovenia-mine-tunnel.jpg" width="240" alt="Underground mine tunnel, Slovenia"> | Underground mine tunnel, Slovenia<br>[PLY on Zenodo (576 MiB)](https://zenodo.org/records/18835599/files/dataset_UWB_Measurements_3D_Model_Mine_Tunnel.zip/container/dataset_UWB_Measurements_3D_Model_Mine_Tunnel/Environment_Data/PointCloud/Cave_Segment1.ply) | Andrej Hrovat, Aleš Simončič, Grega Morano, Teodora Kocevska and Tomaž Javornik (2026), [UWB Measurements and 3D Model of a Mine Tunnel](https://doi.org/10.5281/zenodo.18835599), Zenodo.<br>Preview rendered from the PLY. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | **Scanner unspecified** | | | |
 | <img src="previews/sy-carola.jpg" width="240" alt="SY Carola, steam yacht, Irvine, Scotland"> | SY Carola, steam yacht, Irvine, Scotland<br>[PLY on F3D (133 MiB)](https://f3d.app/data/Carola_PointCloud.ply) | Scottish Maritime Museum, [SY Carola](https://sketchfab.com/3d-models/sy-carola-point-cloud-17bd8188447b48baab75125b9ad20788)<br>Preview rendered from the PLY. | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| **Multiple 3D sensors** | | | |
+| <img src="previews/mari4-yard.jpg" width="240" alt="Overhead structure inside a ship section at Brodosplit"> | Mari4_YARD, ship sections at AIMEN and Brodosplit<br>[45 sensor PLY files in Dataset.zip (3.50 GiB)](https://zenodo.org/records/14591779/files/Dataset.zip) · [File guide](https://zenodo.org/records/14591779/files/README.md) | Carlos Miguel Correia da Costa, INESC TEC (2024), [Mari4_YARD](https://doi.org/10.5281/zenodo.14591779), Zenodo<br>Separate sensor views and variants. Preview from a Zivid 2+ L110 scan at Brodosplit. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## GLB
 
@@ -223,3 +225,10 @@ This is a catalog of known E57 files and sample scans whose licenses permit thei
 | --- | --- | --- | --- |
 | **Scanner unspecified** | | | |
 | <img src="previews/mv-spartan.jpg" width="240" alt="MV Spartan, Clyde puffer, Irvine, Scotland"> | MV Spartan, Clyde puffer, Irvine, Scotland<br>[GLB on Zenodo (107 MiB)](https://zenodo.org/api/records/10383388/files/3bf41cd55bd1406b99f7008c0184a057.glb/content) | Scottish Maritime Museum, [MV Spartan](https://sketchfab.com/3d-models/mv-spartan-point-cloud-3bf41cd55bd1406b99f7008c0184a057), [Objaverse 1.0](https://doi.org/10.5281/zenodo.10383388)<br>Preview rendered from the GLB. | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+
+## LAZ
+
+| Preview | Description + links | Attribution | License |
+| --- | --- | --- | --- |
+| **ULS-500** | | | |
+| <img src="previews/city-of-genoa.jpg" width="240" alt="Underwater lidar of the City of Genoa shipwreck in Lake Huron"> | City of Genoa shipwreck, Lake Huron, Michigan, USA (2020)<br>[10 COPC LAZ files (12.8 MiB)](https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9302/index.html) · [Download list](https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9302/urllist_2020_detroitRiver_lidar_m9302.txt) | GLOS, ASI Marine and NOAA Office for Coastal Management, [2020 GLOS Underwater Lidar](https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9302/metadata_2020_detroitRiver_lidarforHumans.html)<br>Partial coverage of the wreck. Preview rendered from all ten files and coloured by elevation. | [CC BY 1.0](https://creativecommons.org/licenses/by/1.0/) |
