@@ -187,3 +187,10 @@ This is a catalog of known E57 files and sample scans whose licenses permit thei
 | --- | --- | --- | --- |
 | **RIEGL VZ-400i** | | | |
 | <img src="previews/reiche-zeche.jpg" width="240" alt="Reiche Zeche silver mine, Freiberg, Germany"> | Reiche Zeche silver mine, Freiberg, Germany<br>[LAS on PANGAEA (3.88 GiB)](https://download.pangaea.de/dataset/975532/files/3D_point_cloud_GT.las) | Jing Li, Jörg Benndorf, Christian Köhler and Paulina Loskot (2025), [SubSurfaceGeoRobo: A Comprehensive Underground Dataset for SLAM-based Geomonitoring with Sensor Calibration](https://doi.org/10.1594/PANGAEA.975532), PANGAEA.<br>Preview rendered from the LAS. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## PLY
+
+| Preview | Description + links | Attribution | License |
+| --- | --- | --- | --- |
+| **LiDAR (scanner unspecified)** | | | |
+| <img src="previews/slovenia-mine-tunnel.jpg" width="240" alt="Underground mine tunnel, Slovenia"> | Underground mine tunnel, Slovenia<br>[PLY on Zenodo (576 MiB)](https://zenodo.org/records/18835599/files/dataset_UWB_Measurements_3D_Model_Mine_Tunnel.zip/container/dataset_UWB_Measurements_3D_Model_Mine_Tunnel/Environment_Data/PointCloud/Cave_Segment1.ply) | Andrej Hrovat, Aleš Simončič, Grega Morano, Teodora Kocevska and Tomaž Javornik (2026), [UWB Measurements and 3D Model of a Mine Tunnel](https://doi.org/10.5281/zenodo.18835599), Zenodo.<br>Preview rendered from the PLY. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
