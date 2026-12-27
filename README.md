@@ -1,13 +1,13 @@
 # Awesome E57
 
-**156 real-world 3D scans and datasets for commercial use** in product tests, demos and marketing.
+**158 real-world 3D scans and datasets for commercial use** in product tests, demos and marketing.
 
 We downloaded every dataset, verified the files and checked the published license.
 Each entry links to the original source and lists the attribution and license terms.
 
 We're processing samples with [e57.gs](https://e57.gs/) and publish Gaussian Splats on [View.gs](https://view.gs/)
 
-**[E57](#e57)** `148` &nbsp; · &nbsp; **[LAS](#las)** `3` &nbsp; · &nbsp; **[PLY](#ply)** `3` &nbsp; · &nbsp; **[GLB](#glb)** `1` &nbsp; · &nbsp; **[LAZ](#laz)** `1`
+**[E57](#e57)** `150` &nbsp; · &nbsp; **[LAS](#las)** `3` &nbsp; · &nbsp; **[PLY](#ply)** `3` &nbsp; · &nbsp; **[GLB](#glb)** `1` &nbsp; · &nbsp; **[LAZ](#laz)** `1`
 
 ### Latest updates
 
@@ -57,7 +57,9 @@ First interactive Gaussian splats on [View.gs](https://view.gs/) added for selec
 | <img src="previews/pav-8-rivarch-180709-crop.jpg" width="240" alt="Archaeological survey at Pavilion VIII"> | Archaeological survey at Pavilion VIII, University of Virginia<br>`heritage`&nbsp;`site`&nbsp;`excavation` | Will Rourk, [University of Virginia Library (2018)](https://doi.org/10.18130/V3/8GTDST)<br>UVA Dataverse · E57 (1012&nbsp;MiB) | CC0 1.0 |
 | **FARO Focus 3D S120, X130** | | | |
 | <img src="previews/arcola-211218.jpg" width="240" alt="Quarters of enslaved people"> | Quarters of enslaved people, Arcola, Loudoun County, Virginia<br>`heritage`&nbsp;`quarters`&nbsp;`historic` | Will Rourk, [University of Virginia Library (2022)](https://doi.org/10.18130/V3/NRYDIY)<br>UVA Dataverse · E57 (2.09&nbsp;GiB) | CC0 1.0 |
+| <img src="previews/university-hall-intact.jpg" width="240" alt="University Hall, Charlottesville, Virginia, before dismantling (2018)"> | University Hall, Charlottesville, Virginia, before dismantling (2018)<br>`public`&nbsp;`arena`&nbsp;`concrete dome` | Will Rourk and Marc Campbell, [University of Virginia Library (2021)](https://doi.org/10.18130/V3/FZ8DGS)<br>UVA Dataverse, V5.2 · E57 (135.18&nbsp;GiB) | CC0 1.0 |
 | **FARO Focus 3D X130** | | | |
+| <img src="previews/university-hall-pre-demolition.jpg" width="240" alt="University Hall, Charlottesville, Virginia, partially dismantled (21 May 2019)"> | University Hall, Charlottesville, Virginia, partially dismantled (21 May 2019)<br>`public`&nbsp;`arena`&nbsp;`dismantling` | Will Rourk and Marc Campbell, [University of Virginia Library (2021)](https://doi.org/10.18130/V3/FZ8DGS)<br>UVA Dataverse, V5.2 · E57 (12.38&nbsp;GiB) | CC0 1.0 |
 | <img src="previews/valleyrrbridge-20190328.jpg" width="240" alt="Valley Railroad Bridge at Folly Mills Creek"> | Valley Railroad Bridge at Folly Mills Creek<br>`transport`&nbsp;`bridge`&nbsp;`stone arches` | Will Rourk, Wade Goodrich, Jake Gianni, Emily Felber, [University of Virginia Library (2023)](https://doi.org/10.18130/V3/LRHGSC)<br>UVA Dataverse · E57 (2.18&nbsp;GiB) | CC0 1.0 |
 | <img src="previews/lawnroofp6-8-240611.jpg" width="240" alt="University of Virginia"> | University of Virginia, roof between Pavilions VI and VIII<br>`residential`&nbsp;`roof`&nbsp;`dormitory` | Will Rourk, [University of Virginia Library (2025)](https://doi.org/10.18130/V3/0R8PMV)<br>UVA Dataverse · E57 (3.44&nbsp;GiB) | CC0 1.0 |
 | <img src="previews/lawnroof-p3-5-180606.jpg" width="240" alt="University of Virginia"> | University of Virginia, roof between Pavilions III and V<br>`residential`&nbsp;`roof`&nbsp;`dormitory` | Will Rourk, [University of Virginia Library (2026)](https://doi.org/10.18130/V3/CR8YHG)<br>UVA Dataverse · E57 (3.60&nbsp;GiB) | CC0 1.0 |
