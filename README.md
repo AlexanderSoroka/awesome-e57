@@ -180,3 +180,10 @@ This is a catalog of known E57 files and sample scans whose licenses permit thei
 | <img src="previews/tai-o-941756.jpg" width="240" alt="Stilt house in Tai O, Hong Kong, case 941756"> | Stilt house in Tai O, Hong Kong, case 941756<br>[E57 on Mendeley Data (677 MiB)](https://data.mendeley.com/datasets/vtt9tg8pk4/1) | Daniel Elkin, Chi-Yuen Leung, Norah Wang and Yan Wai Yeung (2022), [Mendeley Data, V1](https://doi.org/10.17632/vtt9tg8pk4.1)<br>Preview rendered from the E57. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | **Drone (model unspecified)** | | | |
 | <img src="previews/mali-grad-drone.jpg" width="240" alt="Mali grad, Planina, Slovenia (drone survey)"> | Mali grad, Planina, Slovenia (drone survey) (2.42 GiB E57)<br>[MaliGrad_drone.zip on OPSI (1.88 GiB)](https://podatki.gov.si/dataset/planina-mali-grad/resource/5bde9b8e-fc96-4ff9-a109-4ee81afdea66) | Ministrstvo za kulturo, [3D enote kulturne dediščine Planina - Mali grad (EID 1-04831)](https://podatki.gov.si/dataset/planina-mali-grad)<br>Preview rendered from the E57 in local metric coordinates. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## LAS
+
+| Preview | Description + links | Attribution | License |
+| --- | --- | --- | --- |
+| **RIEGL VZ-400i** | | | |
+| <img src="previews/reiche-zeche.jpg" width="240" alt="Reiche Zeche silver mine, Freiberg, Germany"> | Reiche Zeche silver mine, Freiberg, Germany<br>[LAS on PANGAEA (3.88 GiB)](https://download.pangaea.de/dataset/975532/files/3D_point_cloud_GT.las) | Jing Li, Jörg Benndorf, Christian Köhler and Paulina Loskot (2025), [SubSurfaceGeoRobo: A Comprehensive Underground Dataset for SLAM-based Geomonitoring with Sensor Calibration](https://doi.org/10.1594/PANGAEA.975532), PANGAEA.<br>Preview rendered from the LAS. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
